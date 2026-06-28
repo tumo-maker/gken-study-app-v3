@@ -1,0 +1,1 @@
+function e(e){return Object.entries(e).map(([e,t])=>({fieldId:e,attempted:t.attempted,correct:t.correct,rate:t.attempted>0?t.correct/t.attempted:0}))}export{e as t};

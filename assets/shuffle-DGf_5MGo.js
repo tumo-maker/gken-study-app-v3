@@ -1,0 +1,1 @@
+function e(e,t=Math.random){let n=[...e];for(let e=n.length-1;e>0;e--){let r=Math.floor(t()*(e+1));[n[e],n[r]]=[n[r],n[e]]}return n}function t(t,n){return e(Array.from({length:t},(e,t)=>t),n)}function n(e,t){return t.map(t=>e[t])}function r(e,r){let i=t(e.choices.length,r);return{shuffled:n(e.choices,i),order:i}}export{t as n,r,n as t};

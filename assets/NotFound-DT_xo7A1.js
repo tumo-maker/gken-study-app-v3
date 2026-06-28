@@ -1,0 +1,1 @@
+import{_ as e,d as t,l as n,u as r}from"./index-aBoZcRkA.js";var i=t();function a(){let t=e();return(0,i.jsx)(n,{title:`ページが見つかりません`,description:`お探しのページは存在しないか、移動した可能性があります。`,action:(0,i.jsx)(r,{onClick:()=>t(`/`),children:`トップに戻る`})})}export{a as default};
