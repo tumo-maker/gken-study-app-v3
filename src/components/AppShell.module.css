@@ -1,0 +1,93 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  height: 64px;
+  display: flex;
+  align-items: center;
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  width: 100%;
+  max-width: var(--maxw-content);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.logo {
+  font-size: var(--font-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo:hover {
+  text-decoration: underline;
+}
+
+.navList {
+  display: flex;
+  gap: var(--space-1);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.navLink {
+  display: block;
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  border-radius: var(--radius);
+  font-size: var(--font-sm);
+  font-weight: 500;
+  transition: background-color 0.12s, color 0.12s;
+  white-space: nowrap;
+}
+
+.navLink:hover {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.navLink.active {
+  color: var(--color-primary);
+  background: #e8eef8;
+  font-weight: 600;
+}
+
+.main {
+  max-width: var(--maxw-content);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+/* モバイル: ナビを折り返す */
+@media (max-width: 480px) {
+  .headerInner {
+    flex-wrap: wrap;
+    height: auto;
+    padding: var(--space-3) var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .header {
+    height: auto;
+  }
+
+  .navList {
+    gap: var(--space-1);
+  }
+
+  .navLink {
+    font-size: 13px;
+    padding: var(--space-1) var(--space-2);
+  }
+}

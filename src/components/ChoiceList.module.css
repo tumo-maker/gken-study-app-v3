@@ -1,0 +1,91 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background-color 0.12s, border-color 0.12s;
+  line-height: var(--line-base);
+}
+
+.choice:hover:not(.disabled) {
+  border-color: var(--color-primary);
+  background: var(--color-surface);
+}
+
+.radio {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.choice:focus-within {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.indicator {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.text {
+  flex: 1;
+}
+
+/* 状態 */
+.selected {
+  border-color: var(--color-primary);
+  background: #e8eef8;
+}
+
+.selected .indicator {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+}
+
+.correct {
+  border-color: var(--color-success);
+  background: #e6f4ec;
+}
+
+.correct .indicator {
+  border-color: var(--color-success);
+  background: var(--color-success);
+  color: white;
+  font-weight: 700;
+}
+
+.incorrect {
+  border-color: var(--color-danger);
+  background: #fce8e7;
+}
+
+.incorrect .indicator {
+  border-color: var(--color-danger);
+  background: var(--color-danger);
+  color: white;
+  font-weight: 700;
+}
+
+.disabled {
+  opacity: 0.6;
+  cursor: default;
+}

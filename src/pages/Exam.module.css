@@ -1,0 +1,198 @@
+/* Exam.module.css — 模擬試験ページ（DESIGN_UI §4.3・Q-8 デザイントークン使用） */
+
+.page {
+  max-width: var(--maxw-content);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* ── 開始前オリエンテーション ───────────────────────────────────────────── */
+
+.heading {
+  font-size: var(--font-xl);
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.orientation {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.orientationDesc {
+  font-size: var(--font-lg);
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.orientationNote {
+  font-size: var(--font-base);
+  color: var(--color-text-muted);
+  line-height: var(--line-base);
+  margin: 0;
+}
+
+.orientationActions {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+/* ── 試験中: ヘッダ ─────────────────────────────────────────────────────── */
+
+.examHeader {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  margin: calc(-1 * var(--space-6)) calc(-1 * var(--space-4)) 0;
+}
+
+.progress {
+  font-size: var(--font-sm);
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.unansweredCount {
+  font-size: var(--font-sm);
+  color: var(--color-warning);
+  margin-left: auto;
+  font-weight: 600;
+}
+
+/* ── 試験中: 問題パネル ─────────────────────────────────────────────────── */
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.questionMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.questionNum {
+  font-size: var(--font-sm);
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.stem {
+  font-size: var(--font-base);
+  line-height: var(--line-base);
+  color: var(--color-text);
+  font-weight: 500;
+  margin: 0;
+}
+
+/* ── 選択肢 ─────────────────────────────────────────────────────────────── */
+
+.choices {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.choiceLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.1s;
+  color: var(--color-text);
+  line-height: var(--line-base);
+}
+
+.choiceLabel:hover {
+  background: var(--color-surface);
+}
+
+.choiceSelected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-bg);
+}
+
+.radio {
+  flex-shrink: 0;
+  margin-top: 2px;
+  accent-color: var(--color-primary);
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.choiceText {
+  font-size: var(--font-base);
+}
+
+/* ── 問題間ナビゲーション ───────────────────────────────────────────────── */
+
+.navRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+/* ── 問題一覧ナビゲーター ───────────────────────────────────────────────── */
+
+.navigator {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-6);
+}
+
+/* ── 終了・採点セクション ───────────────────────────────────────────────── */
+
+.submitSection {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-6);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.confirmPanel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.confirmMsg {
+  font-size: var(--font-base);
+  color: var(--color-text);
+  margin: 0;
+}
+
+.confirmActions {
+  display: flex;
+  gap: var(--space-3);
+}

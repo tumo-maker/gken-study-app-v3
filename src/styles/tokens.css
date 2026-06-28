@@ -1,0 +1,54 @@
+/* デザイントークン（DESIGN_UI §2・Q-8） — 全コンポーネントはこれを参照し生値のハードコードを禁止 */
+:root {
+  /* 色（コントラスト AA 4.5:1 以上 — R-010 / WCAG 1.4.3） */
+  --color-bg:         #ffffff;
+  --color-surface:    #f5f7fa;
+  --color-text:       #1a1f29;   /* on bg: 約 15:1 */
+  --color-text-muted: #4a5568;   /* on bg: 約 7:1 */
+  --color-primary:    #1f5fb8;   /* on white: 約 5.3:1（ボタン文字は白） */
+  --color-primary-ink:#ffffff;
+  --color-primary-bg: #e8eef8;   /* primary の淡背景（ホバー等） */
+  --color-success:    #1b7a4b;   /* 正解。色のみに依存せずアイコン/テキスト併用 — WCAG 1.4.1 */
+  --color-danger:     #b3261e;   /* 誤答。同上 */
+  --color-warning:    #8a6100;
+  --color-focus:      #1f5fb8;   /* フォーカスリング */
+  --color-border:     #d0d7e2;
+
+  /* タイポグラフィ */
+  --font-xs:   12px;
+  --font-base: 16px;
+  --font-sm:   14px;
+  --font-lg:   20px;
+  --font-xl:   28px;
+  --line-base: 1.6;
+
+  /* 余白スケール（4の倍数） */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* レイアウト */
+  --radius:        8px;
+  --maxw-content:  720px;
+  --focus-ring:    3px solid var(--color-focus);
+
+  /* ブレークポイント（参照専用 — CSS @media で直接使用） */
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+}
+
+/* モーション軽減（WCAG 2.3.3） */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

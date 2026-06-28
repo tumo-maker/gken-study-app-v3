@@ -1,0 +1,30 @@
+.feedback {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: var(--font-lg);
+}
+
+.icon {
+  font-size: 1.2em;
+  font-style: normal;
+}
+
+.text {
+  font-size: var(--font-base);
+}
+
+.correct {
+  background: #e6f4ec;
+  color: var(--color-success);
+  border: 2px solid var(--color-success);
+}
+
+.incorrect {
+  background: #fce8e7;
+  color: var(--color-danger);
+  border: 2px solid var(--color-danger);
+}
